@@ -34,5 +34,13 @@
   "devDependencies": {
     "@types/node": "^20.10.5",
     "typescript": "^5.3.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/princejain756/schemadiff.git"
+  },
+  "homepage": "https://github.com/princejain756/schemadiff#readme",
+  "bugs": {
+    "url": "https://github.com/princejain756/schemadiff/issues"
   }
 }
